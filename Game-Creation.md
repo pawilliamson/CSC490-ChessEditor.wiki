@@ -1,1 +1,1 @@
-Test
+This is a test of using a **Wiki** for formatted text.
